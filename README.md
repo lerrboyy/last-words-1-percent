@@ -1,6 +1,6 @@
 # Last Words at 1 Percent
 
-[![Competition](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/lerrboyy/last-words-1-percent/competition.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![Competition](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
 [![Rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/lerrboyy/last-words-1-percent/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
 [![Reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/lerrboyy/last-words-1-percent/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
 
