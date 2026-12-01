@@ -1,0 +1,1 @@
+{"description":"Last Words at 1 Percent — one line of last words from a phone at 1% battery, for the make.fun bounty.","devDependencies":{"@types/node":"^24.0.0","typescript":"^5.9.0"},"engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"last-words-1-percent","scripts":{"check":"tsc --noEmit","start":"node main.ts"},"type":"module","version":"1.0.0"}
